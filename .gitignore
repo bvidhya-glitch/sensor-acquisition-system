@@ -6,3 +6,10 @@ node_modules/
 
 #Outputs
 outputs/
+build/
+
+#Build files
+*.exe
+*.ilk
+*.obj
+*.pdb
